@@ -1,0 +1,1 @@
+{"description":"A single Wi-Fi network name, 32 characters or fewer, that lands a joke and implies a whole story: WiFiWentOutForMilkNeverBack","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"u-xvader-tell-a-whole-story-in-32-characters-f86dd978","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
